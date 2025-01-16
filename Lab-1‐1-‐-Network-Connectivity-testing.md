@@ -1,3 +1,7 @@
+In this lab, we used these commands to Ping servers and traced how many hops it takes to get to some hosts
+
+I ran into no problems, the instructions were clear
+
 ipconfig - Displays all current TCP/IP network configuration values and refreshes Dynamic Host Configuration Protocol (DHCP) and Domain Name System (DNS) settings. Used without parameters, ipconfig displays Internet Protocol version 4 (IPv4) and IPv6 addresses, subnet mask, and default gateway for all adapters.
 
 ipconfig /all - The ipconfig /all command displays a detailed list of network interfaces and their configurations on a computer. This includes the IP address, default gateway, and more
