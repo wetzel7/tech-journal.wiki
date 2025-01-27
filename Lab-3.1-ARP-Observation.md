@@ -1,10 +1,9 @@
 A brief (one sentence) summary describing what you did in the lab.
-
+Pinging and reading arp packets in Wireshark
 Any commands or instructions that you found useful and will need to use again in the future.
 
 Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-
-Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
+using arp -d didnt work so using sudo ip -s -s neigh flush all instead to flush cache
 
 
 sudo command - (Super User DO) command in Linux is generally used as a prefix for some commands that only superusers are allowed to run. If you prefix any command with “sudo”, it will run that command with elevated privileges or in other words allow a user with proper permissions to execute a command as another user, such as the superuser. 
