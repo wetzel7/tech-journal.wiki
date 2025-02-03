@@ -1,4 +1,6 @@
 A brief (one sentence) summary describing what you did in the lab.
+setting up a network in packet tracer and obtaining a mac address table for future reference using the ping command
 Any commands or instructions that you found useful and will need to use again in the future.
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-Labs will also contain specific items to include or questions to answer within your tech journal. (For this lab, you'll find them at the very end of this document.)
+
+show mac-address-table in the switch to show all mac addresses traffic has previously visited
+
