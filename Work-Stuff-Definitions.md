@@ -5,6 +5,6 @@ Command and Control - A technique used by threat actors to communicate with comp
 
 Batch file - A batch file is a script file in DOS, OS/2 and Microsoft Windows. It consists of a series of commands to be executed by the command-line interpreter, stored in a plain text file.
 
-.MSI - Windows Installer package file used for installing software and updates on Windows operating systems. It contains all the necessary information for the installation process, including files to be installed and their installation locations. MSI files are typically opened by double-clicking them, which triggers the Windows Installer program to handle the installation process.
+.MSI - Windows Installer package file used for installing software and updates on Windows operating systems, containing all the necessary information for the installation process, including files to be installed and their installation locations. MSI files are typically opened by double-clicking them, which triggers the Windows Installer program to handle the installation process
 
-TLS certificate - a data file that uses the TLS protocol to encrypt data sent between a browser and a web server, ensuring secure communications and authentication for websites.
+TLS certificate - a data file that uses the TLS protocol to encrypt data sent between a browser and a web server, ensuring secure communications and authentication for websites
