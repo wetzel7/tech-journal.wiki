@@ -1,0 +1,1 @@
+Packer - A tool used to compress executable files
