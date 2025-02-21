@@ -2,3 +2,7 @@ Packer - A tool used to compress executable files making it harder to detect by 
 
 Command and Control - A technique used by threat actors to communicate with compromised devices over a network, using the compromised machine to continue to infect more machines 
 ![image](https://github.com/user-attachments/assets/4d61e1f9-c755-467c-b07d-f063302cb85d)
+
+Batch file - A batch file is a script file in DOS, OS/2 and Microsoft Windows. It consists of a series of commands to be executed by the command-line interpreter, stored in a plain text file.
+
+.MSI - Windows Installer package file used for installing software and updates on Windows operating systems. It contains all the necessary information for the installation process, including files to be installed and their installation locations. MSI files are typically opened by double-clicking them, which triggers the Windows Installer program to handle the installation process.
