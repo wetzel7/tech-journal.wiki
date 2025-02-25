@@ -10,3 +10,5 @@ Batch file - A batch file is a script file in DOS, OS/2 and Microsoft Windows. I
 TLS certificate - a data file that uses the TLS protocol to encrypt data sent between a browser and a web server, ensuring secure communications and authentication for websites
 
 XSS - Cross site scripting, an attack in which an attacker injects malicious code into vulnerable web applications. XSS does not target the application directly. Instead, XSS targets the users of a web application.
+
+Ransomware - The practice of selling someone's data back to them after encrypting it without their consent, a type of malware which prevents you from accessing your device and the data stored on it, usually by encrypting your files. A criminal group will then demand a ransom in exchange for decryption.
