@@ -8,3 +8,5 @@ Batch file - A batch file is a script file in DOS, OS/2 and Microsoft Windows. I
 .MSI - Windows Installer package file used for installing software and updates on Windows operating systems, containing all the necessary information for the installation process, including files to be installed and their installation locations. MSI files are typically opened by double-clicking them, which triggers the Windows Installer program to handle the installation process
 
 TLS certificate - a data file that uses the TLS protocol to encrypt data sent between a browser and a web server, ensuring secure communications and authentication for websites
+
+XSS - Cross site scripting, an attack in which an attacker injects malicious code into vulnerable web applications. XSS does not target the application directly. Instead, XSS targets the users of a web application.
