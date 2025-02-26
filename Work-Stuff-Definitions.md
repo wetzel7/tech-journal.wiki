@@ -18,4 +18,5 @@ Output encoding - One of the most effective ways to prevent XSS attacks is to ap
 Escape functions - In web development and content management systems like WordPress, escaping user data is crucial for security reasons. Functions like esc_attr(), esc_html(), and esc_url() are used to sanitize and escape user input to prevent security vulnerabilities such as XSS
 
 DOM (Document Object Model) - interface thats treats HTML or XML documents as a tree structure where each node is an object representing a portion of the document
+
 ![image](https://github.com/user-attachments/assets/9fd88586-396d-461b-9ffa-3b21ad1ecdc9)
