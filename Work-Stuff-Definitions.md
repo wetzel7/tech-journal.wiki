@@ -20,3 +20,13 @@ Escape functions - In web development and content management systems like WordPr
 DOM (Document Object Model) - interface thats treats HTML or XML documents as a tree structure where each node is an object representing a portion of the document
 
 ![image](https://github.com/user-attachments/assets/9fd88586-396d-461b-9ffa-3b21ad1ecdc9)
+
+HTML sanitization - HTML sanitization is the process of scanning an HTML document and producing a new HTML document that only keeps whatever tags and attributes designated as safe, preventing the execution of cross site scripting by removing the undesirable executing portion of an HTML 
+
+XSS Sinks - places where user-controlled input is inserted into a webpage. A sink can either be a "safe" sink or a "dangerous" sink.
+
+Safe Sinks - https://medium.com/@fath3ad.22/understanding-dom-based-xss-sources-and-sinks-c17ae4bc7455 - XSS sinks are places where variables are placed into your webpage, safe sinks are when the sink where variables are placed are stripped of their code attribute and are only displayed as text, whereas a regular sink would execute the code
+
+Safe Sinks - These are places where user input is displayed as plain text or is otherwise sanitized before being inserted into the page. For example, if input is displayed inside an HTML element such as <div> or <span>, and the input is escaped properly, it will not be executed as code, even if it contains JavaScript or HTML tags. In these cases, any potentially dangerous code is not executed.
+
+Dangerous (Regular) Sinks - These are places where the user input is directly inserted into the DOM in a way that can lead to code execution. For example, if input is placed inside a <script> tag, an onclick attribute, or any other part of the page where it is interpreted as code, the user input could execute malicious scripts, leading to an XSS attack.
