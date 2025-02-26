@@ -17,7 +17,7 @@ Output encoding - One of the most effective ways to prevent XSS attacks is to ap
 
 Escape functions - In web development and content management systems like WordPress, escaping user data is crucial for security reasons. Functions like esc_attr(), esc_html(), and esc_url() are used to sanitize and escape user input to prevent security vulnerabilities such as XSS
 
-DOM (Document Object Model) - interface thats treats HTML or XML documents as a tree structure where each node is an object representing a portion of the document
+DOM (Document Object Model) - interface that's treats HTML or XML documents as a tree structure where each node is an object representing a portion of the document
 
 ![image](https://github.com/user-attachments/assets/9fd88586-396d-461b-9ffa-3b21ad1ecdc9)
 
@@ -32,3 +32,5 @@ Safe Sinks - These are places where user input is displayed as plain text or is 
 Dangerous (Regular) Sinks - These are places where the user input is directly inserted into the DOM in a way that can lead to code execution. For example, if input is placed inside a <script> tag, an onclick attribute, or any other part of the page where it is interpreted as code, the user input could execute malicious scripts, leading to an XSS attack.
 
 Defense in depth - refers to layered defenses and several mitigating factors on each layer, leading to more chances to detect attacks as they attempts to penetrate each layer. 
+
+AppLocker - helps you control which apps and files users can run. These include executable files, scripts, Windows Installer files, dynamic-link libraries (DLLs), packaged apps, and packaged app installers. 
