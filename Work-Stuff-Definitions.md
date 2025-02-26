@@ -30,3 +30,5 @@ Safe Sinks - https://medium.com/@fath3ad.22/understanding-dom-based-xss-sources-
 Safe Sinks - These are places where user input is displayed as plain text or is otherwise sanitized before being inserted into the page. For example, if input is displayed inside an HTML element such as <div> or <span>, and the input is escaped properly, it will not be executed as code, even if it contains JavaScript or HTML tags. In these cases, any potentially dangerous code is not executed.
 
 Dangerous (Regular) Sinks - These are places where the user input is directly inserted into the DOM in a way that can lead to code execution. For example, if input is placed inside a <script> tag, an onclick attribute, or any other part of the page where it is interpreted as code, the user input could execute malicious scripts, leading to an XSS attack.
+
+Defense in depth - refers to layered defenses and several mitigating factors on each layer, leading to more chances to detect attacks as they attempts to penetrate each layer. 
