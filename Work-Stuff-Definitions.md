@@ -11,6 +11,15 @@ TLS certificate - a data file that uses the TLS protocol to encrypt data sent be
 
 XSS - Cross site scripting, an attack in which an attacker injects malicious code into vulnerable web applications. XSS does not target the application directly. Instead, XSS targets the users of a web application. The malicious content sent to the web browser often takes the form of a segment of JavaScript, but may also include HTML, Flash, or any other type of code that the browser may execute. The variety of attacks based on XSS is almost limitless, but they commonly include transmitting private data, like cookies or other session information, to the attacker, redirecting the victim to web content controlled by the attacker, or performing other malicious operations on the user’s machine under the guise of the vulnerable site.
 
+Types of XSS
+Reflected XSS - Reflected XSS is a form of XSS that involves an application reflecting malicious code received from an HTTP request. A victim can click on a website URL that has encoded a message in the URL's parameters, it can lead the unsanitized input from the URL parameter to have the victim attacked by the attackers malicious script running from the simple link with some parameters added. Whenever a user visits the page from that link, the attacker’s script executes leaving them vulnerable.
+![image](https://github.com/user-attachments/assets/ec547b49-140f-4746-96ad-0ae7942a8cb8)
+
+Stored/Persistent XSS - Stored XSS involves an application receiving data from a malicious source and storing that malicious data for use in later HTTP responses. Any untrusted source such as comments on a webpage if the input is unsanitized can lead to this attack, as the page stores the input to be later loaded onto another user’s request and the malicious script is executed and allows the attacker to take control of a users session for example.
+
+DOM-based XSS - A hybrid of the two attack methods, the DOM based XSS attack is initiated by the attacker crafting a URL containing a malicious string and sending it to the victim. Clicking the link, the web page loads as normal not including the malicious string, then once the legitimate code has executed, the malicious code takes place and executes by being contained in the malicious URL the victim has clicked on, subjecting them to the threat actors intentions
+![image](https://github.com/user-attachments/assets/d9d84063-2667-4fff-8977-fa7c8726f40a)
+
 Ransomware - The practice of selling someone's data back to them after encrypting it without their consent, a type of malware which prevents you from accessing your device and the data stored on it, usually by encrypting your files. A criminal group will then demand a ransom in exchange for decryption.
 
 Output encoding - One of the most effective ways to prevent XSS attacks is to apply output encoding to any user-supplied or untrusted data that is displayed on the web page. Output encoding is the process of transforming data into a safe format that does not interfere with the intended functionality or appearance of the web page.
