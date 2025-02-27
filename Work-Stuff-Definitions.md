@@ -43,3 +43,5 @@ Dangerous (Regular) Sinks - These are places where the user input is directly in
 Defense in depth - refers to layered defenses and several mitigating factors on each layer, leading to more chances to detect attacks as they attempts to penetrate each layer. 
 
 AppLocker - helps you control which apps and files users can run. These include executable files, scripts, Windows Installer files, dynamic-link libraries (DLLs), packaged apps, and packaged app installers. 
+
+Ping Sweep - A ping sweep (also known as an ICMP sweep) is a basic network scanning technique used to determine which of a range of IP addresses map to live hosts 
