@@ -1,1 +1,3 @@
-e
+What gave you the most difficulty and what lessons learned do you wish to carry forward? It can be a continuation of deliverable 1 if you wish. 
+
+Figuring out the issues with my calculations on the subnetting and subnet masks as well as the CIDRs of the networks was very difficult as if i messed those up it would throw off the entire network, a very frustrating thing to have to deal with all in all. I had issues with packet tracer as well but realized that machines needed a few seconds to recognize the machines they were pinging and things weren't instantaneous
