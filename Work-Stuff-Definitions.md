@@ -45,3 +45,12 @@ Defense in depth - refers to layered defenses and several mitigating factors on 
 AppLocker - helps you control which apps and files users can run. These include executable files, scripts, Windows Installer files, dynamic-link libraries (DLLs), packaged apps, and packaged app installers. 
 
 Ping Sweep - A ping sweep (also known as an ICMP sweep) is a basic network scanning technique used to determine which of a range of IP addresses map to live hosts 
+
+IPv4 Address Classes - Class A, Class B, Class C, Class D, Class E
+![image](https://github.com/user-attachments/assets/cf41423e-051e-4060-96f6-3f3ee2d0609e)
+
+Loopback - Only a single address is used, all other addresses are reserved but loop back to the local host
+
+Link-Local Addresses - IPv4 addresses that are only used for communication between a logical division of the network or in the broadcast domain to which the host is not connected
+![image](https://github.com/user-attachments/assets/1baa22b4-fe09-4575-b6ce-837b5ee9c9ae)
+
