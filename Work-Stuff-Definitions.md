@@ -54,3 +54,41 @@ Loopback - Only a single address is used, all other addresses are reserved but l
 Link-Local Addresses - IPv4 addresses that are only used for communication between a logical division of the network or in the broadcast domain to which the host is not connected
 ![image](https://github.com/user-attachments/assets/1baa22b4-fe09-4575-b6ce-837b5ee9c9ae)
 
+Private Address Space - Class A, 10.0.0.0 to 10.255.255.255, Class B, 172.16.0.0 to 172.31.255.255, Class C, 192.168.0.0 to 192.168.255.255
+
+Default Subnet Masks - Class A, 255.0.0.0, Class B, 255.255.0.0, Class C, 255.255.255.0 
+
+IPv4 - Internet protocol version v4 is the most widely used system for identifying devices on a network, using a set of four numbers separated by periods to give each device a unique address. Each address consists of 32 bits grouped into four octets/bytes, and each octet can represent 256 numbers ranging from 0 to 255 being represented in decimal format.
+![image](https://github.com/user-attachments/assets/6f3a2d7d-9dae-4d85-a099-c28b47fa4cd1)
+
+IPv6 - Meant to work in cooperation with IPv4, IPv6 is the next generation internet protocol address standard. IPv4, running out of addresses with the number of devices being used, IPv6 is being deployed to meet the need for more internet addresses, using 128 bit address space it allows for many more than IPv4's 32 bit address format
+![image](https://github.com/user-attachments/assets/5de9935d-8bd7-47d0-b106-0f678fc58bb6)
+
+DORA - DORA is a DHCP process that stands for Discover Offer Request Acknowledge
+> DHCP client sends out a DHCP discover message to find the DHCP server, a layer 2 and 3 broadcasst
+> DHCP server receives the DHCP discover message from the client and sends back the DHCP offer message with an IP address lease 
+> 
+
+Slaac
+
+CIDR
+
+Public Addressing
+
+Private Addressing
+
+Broadcast Address
+
+Network Address
+
+Hosts
+
+Network Class
+
+DHCP - Network Protocol used to automate the process of assigning IP addresses and other network configuration things to devices on a network
+
+Unicast - A term to describe communication between one point to another point, one packet from a single source to a specified destination
+
+Broadcast - A term used to describe communication where a piece of information is sent from one point to all other points, one sender but all connected receivers receive the data sent by the one sender
+
+Multicast - A term used to describe communication where a piece of information is sent from one or more points to a set of other points, in this case one or more senders and the information is distributed to a set of receivers
