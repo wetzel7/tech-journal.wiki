@@ -65,13 +65,18 @@ IPv6 - Meant to work in cooperation with IPv4, IPv6 is the next generation inter
 ![image](https://github.com/user-attachments/assets/5de9935d-8bd7-47d0-b106-0f678fc58bb6)
 
 DORA - DORA is a DHCP process that stands for Discover Offer Request Acknowledge
-> DHCP client sends out a DHCP discover message to find the DHCP server, a layer 2 and 3 broadcasst
+> DHCP client sends out a DHCP discover message to find the DHCP server, a layer 2 and 3 broadcast
 > DHCP server receives the DHCP discover message from the client and sends back the DHCP offer message with an IP address lease 
-> 
+> DHCP client receives the offer and replies with a DHCP request message, telling the server its fine with the IP address, please allocate it to me
+> DHCP acknowledgement message is the last message, sent by the server to the DHCP client, giving the DHCP client the IP address
 
-Slaac
+Slaac - Stands for Stateless Address Autoconfiguration and the name pretty much explains what it does. It is a mechanism that enables each host on the network to auto-configure a unique IPv6 address without any device keeping track of which address is assigned to which node.
+> Router Advertisement (RA): Routers periodically send out Router Advertisement messages to announce the network’s presence and provide information like the network prefix.
+> Address Generation: A device uses the network prefix from the RA and combines it with a unique identifier (often generated from its MAC address or random value) to create its own IPv6 address.
+> Duplicate Address Detection (DAD): The device checks to make sure the generated address is unique on the network. If no conflict is found, the device uses the address.
+> No DHCP Needed: Unlike IPv4, there is no need for a central DHCP server to assign addresses.
 
-CIDR
+CIDR - Classless inter-domain routing / supernetting is a method of assigning IP addresses that improves the efficiency of address distribution and replaces the previous system based on class A, B, and C, networks
 
 Public Addressing
 
