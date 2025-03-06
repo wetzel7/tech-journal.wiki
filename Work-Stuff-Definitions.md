@@ -82,7 +82,7 @@ Slaac - Stands for Stateless Address Autoconfiguration and the name pretty much 
 >
 > No DHCP Needed: Unlike IPv4, there is no need for a central DHCP server to assign addresses.
 
-CIDR - Classless inter-domain routing / supernetting is a method of assigning IP addresses that improves the efficiency of address distribution and replaces the previous system based on class A, B, and C, networks
+CIDR - Classless inter-domain routing / supernetting is a method of assigning IP addresses that improves the efficiency of address distribution and replaces the previous system based on class A, B, and C, networks. The core of CIDR is variable length subnet masking, allowing network admins to divide IP address space into subnets of different sizes, each subnet containing a specific number of hosts, determined by how many IP addresses it can hold.
 
 Public Addressing - Public IP addresses are IP addresses used to communicate outside of the network, connected and discoverable by the internet
 
