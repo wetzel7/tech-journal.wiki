@@ -84,17 +84,22 @@ Slaac - Stands for Stateless Address Autoconfiguration and the name pretty much 
 
 CIDR - Classless inter-domain routing / supernetting is a method of assigning IP addresses that improves the efficiency of address distribution and replaces the previous system based on class A, B, and C, networks
 
-Public Addressing
+Public Addressing - Public IP addresses are IP addresses used to communicate outside of the network, connected and discoverable by the internet
 
-Private Addressing
+Private Addressing - Private IP addresses are a system of IP addresses that are used to communicate in the same network, using a private IP data/information can be sent or received within the same network
 
-Broadcast Address
+Broadcast Address - A broadcast is any message or data sent to all hosts in a network, a broadcast address is a network address used to transmit to all devices connected to a network. Broadcasts allow information and services to be transmitted to all devices and components on a network without the need to know their individual IP addresses.
 
-Network Address
+Network Address - A network address is any logical or physical address that uniquely distinguishes a network node or device over a computer or telecommunications network. It is a numeric/symbolic number or address that is assigned to any device that seeks access to or is part of a network.
 
-Hosts
+Hosts - a specific network node that is assigned a network layer host address
 
-Network Class
+Network Class - Network Classes refer to an early class system of networks that divided networks by size into Class A, B, and C. The amount of IP combinations goes from largest to smallest, class A having the most and C having the least.
+> Class A - Large sized organizations, 16,777,216 hosts
+> 
+> Class B -  Medium sized organizations, 65,536 hosts
+> 
+> Class C - Small sized organizations, 256 hosts
 
 DHCP - Network Protocol used to automate the process of assigning IP addresses and other network configuration things to devices on a network
 
