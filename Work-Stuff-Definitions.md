@@ -108,3 +108,7 @@ Unicast - A term to describe communication between one point to another point, o
 Broadcast - A term used to describe communication where a piece of information is sent from one point to all other points, one sender but all connected receivers receive the data sent by the one sender
 
 Multicast - A term used to describe communication where a piece of information is sent from one or more points to a set of other points, in this case one or more senders and the information is distributed to a set of receivers
+
+Windows Active Directory - Windows Active Directory is a database and set of services that allows connecting users with the network resources they require to complete their work. Active Directory is used to manage devices, users, domains, and objects in a network, leading organizations to use it for access and identity management utilities. 
+
+Headless Architecture - Headless architecture is a software development concept where the frontend (user interface – UI) is separated from the backend (business logic) layer of the website. This decoupling allows for better customization, faster development, and a much quicker time-to-market for businesses.
