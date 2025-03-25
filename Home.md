@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+<h1>Tech Journal Wiki</h1>
 </head>
 <body>
 
