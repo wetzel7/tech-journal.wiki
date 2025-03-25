@@ -13,6 +13,6 @@
 
 
 <a href="https://github.com/wetzel7/tech-journal/wiki/Labs-for-NET%E2%80%90150">Labs done for NET-150<a/>
-<p> Above links to all Labs I've done for my Networking Fundamentals 150 level class </p>
+ Above links to all Labs I've done for my Networking Fundamentals 150 level class 
 </body>
 </html>
