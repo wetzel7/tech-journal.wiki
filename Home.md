@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Tech Journal GitHub</title>
 </head>
 <body>
 
