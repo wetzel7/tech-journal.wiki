@@ -35,3 +35,6 @@
 <p> 
 <p/>
 <a href="https://github.com/wetzel7/tech-journal/wiki/Lab-11-%E2%80%90-VLANs-in-Packet-Tracer-Parts-1-and-2">Lab 11 ‐ VLANs in Packet Tracer Parts 1 and 2<a/>
+<p> 
+<p/>
+<a href="https://github.com/wetzel7/tech-journal/wiki/LAB-12%E2%80%901-%E2%80%90-Building-a-WLAN-in-Packet-Tracer">LAB 12-1 - Building a WLAN in Packet Tracer<a/>
