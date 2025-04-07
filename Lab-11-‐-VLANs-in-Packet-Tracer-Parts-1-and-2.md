@@ -1,1 +1,3 @@
-e
+Entry for creating VLANs on a switch - Creating VLANs on a switch is as easy as putting in a number assigned to the VLAN and a name into the VLAN database and assigning ports to it in their respective configuration tabs
+Entry for configuring an interface as an Access port - Go to the desired Ethernet tab and click whatever vlan you want to assign that port to
+Entry for configuring an interface as a Trunk port - go to the port with the connection to the other switch with the other VLAN and convert it to a trunk port not an access port by checking the connecting VLANs
