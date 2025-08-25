@@ -33,3 +33,9 @@ For configuring LAN assign the IP 10.0.5.2/24, do the same
 once all configured you can reach the webconfigurator by opening the following url https://10.0.5.2/ 
 <img width="747" height="422" alt="{8A8C8468-6C97-44C7-A032-B2F9E0885658}" src="https://github.com/user-attachments/assets/14df452b-9ad3-4740-a03b-fd967764f5c7" />
 above image pfsense options menu
+
+Workstation Portion:
+Change the network adapter bridge to be on the lan, personalized (depicted below)
+<img width="685" height="241" alt="{C78FA3CE-0202-453E-8FDA-0515FDFF25B3}" src="https://github.com/user-attachments/assets/443bd935-e95f-46e7-87aa-0cf2f7000a9c" />
+
+rename the pc to wks01-logan using file explorer, clicking on this pc, properties, and change settings
