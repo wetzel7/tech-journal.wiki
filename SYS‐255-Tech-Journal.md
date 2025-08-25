@@ -1,1 +1,1 @@
-s
+Week 1 - https://github.com/wetzel7/tech-journal/wiki/SYS%E2%80%90255-Week-1-Notes
