@@ -14,6 +14,7 @@ Assigned Wan IP - 10.0.17.115
 lan address 10.0.5.0/24
 default gateway 10.0.5.2
 LAB 1
+(https://docs.google.com/document/d/1F5cKTr2KvREeJTosFjZFiitgOSefjVZeOyO6XptOhPs/edit?tab=t.0)
 Under hardware submenu of proxmox configure both network adapters to the specifications below including chaning the bridge and model 
 
 Net0
@@ -38,4 +39,8 @@ Workstation Portion:
 Change the network adapter bridge to be on the lan, personalized (depicted below)
 <img width="685" height="241" alt="{C78FA3CE-0202-453E-8FDA-0515FDFF25B3}" src="https://github.com/user-attachments/assets/443bd935-e95f-46e7-87aa-0cf2f7000a9c" />
 
-rename the pc to wks01-logan using file explorer, clicking on this pc, properties, and change settings
+rename the pc to wks01-logan using file explorer, clicking on this pc, properties, and change settings button to navigate to the right tab to change the name, then restart the OS for the changes to take effect
+
+Adding a local admin (not champuser) -> lusrmgr.msc (Account System Settings) -> Users -> Add New User (logan.savage-loc) -> Password Never Expires
+using this documentation (https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?tab=t.0#heading=h.guaw6r7wcr5j)
+
