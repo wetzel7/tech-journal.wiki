@@ -15,4 +15,8 @@
 </body>
 </html>
 
-
+<h3>NET‐215 Tech Journal</h3>
+<a href="https://github.com/wetzel7/tech-journal/wiki/NET%E2%80%90215%E2%80%9001:-Network-Protocols">Labs done for NET-215<a/>
+<p> Above links to all Labs I've done for my Networking Protocols 215 level class </p>
+</body>
+</html>
