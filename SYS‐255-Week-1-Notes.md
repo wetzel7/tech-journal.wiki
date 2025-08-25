@@ -1,3 +1,35 @@
 Build maintain protect defend
 
+Lab Architecture:
 <img width="692" height="532" alt="264481950-b8a79c21-2d2d-419c-aea3-7ce2aaf0a7b4" src="https://github.com/user-attachments/assets/655569dc-d006-40ad-b2c4-f7ba2fc155fe" />
+10.0.5.100 lan, studentx to firewall, firewalls minimum have two connections, filtering the network traffic, green and yellow are different networks so the firewall connects them to talk through it. 10.0.17.1xx is a WAN, firewall connects Lan to something else, this time being a wan 10.0.17.1xx
+
+airgapped - separation of an upstream gateway (no connection outside of machine that is airgapped)
+
+https://prox01.cyber.local
+
+Use viewportal to remote into VMs https://viewportal.champlain.edu/portal/webclient/#/launchitems
+
+Assigned Wan IP - 10.0.17.115
+lan address 10.0.5.0/24
+default gateway 10.0.5.2
+LAB 1
+Under hardware submenu of proxmox configure both network adapters to the specifications below including chaning the bridge and model 
+
+Net0
+<img width="655" height="217" alt="{F2FABDFD-693E-4C15-BEFA-07909A2C0864}" src="https://github.com/user-attachments/assets/edc4a124-50de-4eab-9549-b3b973cd29b2" />
+
+Net1
+<img width="644" height="210" alt="{04F80BDE-8676-47E6-A297-F053C660C79D}" src="https://github.com/user-attachments/assets/d90e6687-e6ae-4ea1-8514-c54f042d064a" />
+
+going into console vms do not need to be set up now
+
+assign WAN interface to em0 and lan interface to em1, no assigning to VLANS
+
+Next step involves assigning IP addresses to interfaces using option 2, configuring the IPv4 addresses for the WAN.
+No DHCP, manually assigned IPs. For WAN use the assigned IP address by jeastman (10.0.17.115). Continue to say yes to assigning the upstream gateway as the default for the WAN, (10.0.17.2) then saying no to IPv6, HTTP, and DHCP server on wan
+
+For configuring LAN assign the IP 10.0.5.2/24, do the same
+once all configured you can reach the webconfigurator by opening the following url https://10.0.5.2/ 
+<img width="747" height="422" alt="{8A8C8468-6C97-44C7-A032-B2F9E0885658}" src="https://github.com/user-attachments/assets/14df452b-9ad3-4740-a03b-fd967764f5c7" />
+above image pfsense options menu
