@@ -20,3 +20,9 @@
 <p> Above links to all Labs I've done for my Networking Protocols 215 level class </p>
 </body>
 </html>
+
+<h3>SYS-255 Tech Journal</h3>
+<a href="https://github.com/wetzel7/tech-journal/wiki/NET%E2%80%90215%E2%80%9001:-Network-Protocols">Labs done for SYS-255<a/>
+<p> Above links to all Labs I've done for my System Admin & Network Services I 255 level class </p>
+</body>
+</html>
